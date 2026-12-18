@@ -12,5 +12,5 @@ class VoronoiCell:
 	region_id: uuid4 = field(default = None)
 	cell_id: uuid4 = field(default_factory = uuid4)
 	
-	def cell_dist(self, other_cell: VoronoiCell):
+	def cell_dist(self, other_cell):
 		return abs(self.x - other_cell.x) + abs(self.y - other_cell.y)
