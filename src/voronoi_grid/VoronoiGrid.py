@@ -10,6 +10,8 @@ from random import sample
 
 from collections import Counter
 
+from uuid import uuid4
+
 VORONOI_GRID_WIDTH_IN_CELLS = 10
 VORONOI_GRID_HEIGHT_IN_CELLS = 10
 
